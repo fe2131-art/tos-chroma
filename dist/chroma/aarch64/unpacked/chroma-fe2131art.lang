@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Chroma TOS 7 Docker application.
+# File name MUST be: chroma.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma 是为 TerraMaster NAS 打造的开源 AI 原生向量数据库。通过 HTTP API 存储向量嵌入并运行相似度搜索，适用于检索增强生成与语义搜索应用。基于官方 Chroma Docker 镜像打包（Apache License 2.0）。没有内置网页界面：该端口提供 HTTP API。默认不启用身份验证，因此请将本应用保留在本地网络内，或设置上游提供的身份验证选项。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。API 为仅供本地网络使用的纯 HTTP。"
+
+[zh-hk]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma 是為 TerraMaster NAS 打造的開源 AI 原生向量資料庫。透過 HTTP API 儲存向量嵌入並執行相似度搜尋，適用於檢索增強生成與語義搜尋應用。基於官方 Chroma Docker 映像打包（Apache License 2.0）。沒有內置網頁介面：該連接埠提供 HTTP API。預設不啟用身份驗證，因此請將本應用程式保留在本地網絡內，或設定上游提供的身份驗證選項。資料儲存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。API 為僅供本地網絡使用的純 HTTP。"
+
+[en-us]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma is an open-source, AI-native vector database for your TerraMaster NAS. Store embeddings and run similarity search over the HTTP API, for retrieval-augmented generation and semantic search apps. Packaged from the official Chroma Docker image (Apache License 2.0). There is no built-in web interface: the port serves the HTTP API. Authentication is off by default, so keep the app on your local network or set the upstream auth options. Data is stored in the TOS data folder, so back it up with the rest of your NAS data. The API is plain HTTP for your local network only."
+
+[ko-kr]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma는 TerraMaster NAS를 위한 오픈소스 AI 네이티브 벡터 데이터베이스입니다. HTTP API로 임베딩을 저장하고 유사도 검색을 실행하여 검색 증강 생성 및 시맨틱 검색 앱에 활용하세요. 공식 Chroma Docker 이미지(Apache License 2.0)를 기반으로 패키징되었습니다. 내장 웹 인터페이스는 없습니다. 이 포트는 HTTP API를 제공합니다. 인증은 기본적으로 꺼져 있으므로 앱을 로컬 네트워크 안에서만 사용하거나 상류의 인증 옵션을 설정하세요. 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요. API는 로컬 네트워크 전용 일반 HTTP입니다."
+
+[ja-jp]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma は TerraMaster NAS 向けのオープンソースの AI ネイティブなベクトルデータベースです。HTTP API で埋め込みベクトルを保存し、類似度検索を実行できます。検索拡張生成やセマンティック検索アプリに使えます。公式 Chroma Docker イメージ（Apache License 2.0）を基にパッケージ化しました。組み込みの Web インターフェースはありません。このポートは HTTP API を提供します。認証は既定で無効のため、アプリはローカルネットワーク内でのみ使うか、上流の認証オプションを設定してください。データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。API はローカルネットワーク専用の平文 HTTP です。"
+
+[de-de]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma ist eine quelloffene, KI-native Vektordatenbank für Ihr TerraMaster NAS. Speichern Sie Embeddings und führen Sie Ähnlichkeitssuche über die HTTP-API aus, für Retrieval-Augmented Generation und semantische Suchanwendungen. Paketiert aus dem offiziellen Chroma-Docker-Image (Apache License 2.0). Es gibt keine eingebaute Weboberfläche: Der Port stellt die HTTP-API bereit. Die Authentifizierung ist standardmäßig deaktiviert — betreiben Sie die App daher nur in Ihrem lokalen Netzwerk oder richten Sie die Authentifizierungsoptionen des Upstreams ein. Die Daten liegen im TOS-Datenordner, sichern Sie sie also mit den übrigen NAS-Daten. Die API ist reines HTTP nur für Ihr lokales Netzwerk."
+
+[fr-fr]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma est une base de données vectorielle open source, native de l'IA, pour votre TerraMaster NAS. Stockez des embeddings et effectuez des recherches par similarité via l'API HTTP, pour la génération augmentée par récupération et les applications de recherche sémantique. Empaqueté à partir de l'image Docker officielle de Chroma (Apache License 2.0). Il n'y a pas d'interface web intégrée : le port sert l'API HTTP. L'authentification est désactivée par défaut, gardez donc l'application sur votre réseau local ou configurez les options d'authentification en amont. Les données sont stockées dans le dossier de données TOS, sauvegardez-les donc avec le reste des données de votre NAS. L'API est en HTTP simple, pour votre réseau local uniquement."
+
+[it-it]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma è un database vettoriale open source, nativo per l'IA, per il tuo TerraMaster NAS. Archivia embedding ed esegui ricerche per similarità tramite l'API HTTP, per la generazione aumentata dal recupero e le app di ricerca semantica. Impacchettato dall'immagine Docker ufficiale di Chroma (Apache License 2.0). Non c'è un'interfaccia web integrata: la porta serve l'API HTTP. L'autenticazione è disattivata per impostazione predefinita, quindi tieni l'app solo nella tua rete locale oppure imposta le opzioni di autenticazione a monte. I dati sono archiviati nella cartella dati TOS, quindi eseguine il backup insieme al resto dei dati del NAS. L'API è semplice HTTP, solo per la tua rete locale."
+
+[es-es]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma es una base de datos vectorial de código abierto, nativa de IA, para su TerraMaster NAS. Almacene embeddings y ejecute búsquedas por similitud a través de la API HTTP, para aplicaciones de generación aumentada por recuperación y búsqueda semántica. Empaquetado a partir de la imagen Docker oficial de Chroma (Apache License 2.0). No hay interfaz web integrada: el puerto sirve la API HTTP. La autenticación está desactivada por defecto, así que mantenga la aplicación solo en su red local o configure las opciones de autenticación del proyecto original. Los datos se guardan en la carpeta de datos de TOS, así que haga una copia de seguridad junto con el resto de los datos de su NAS. La API es HTTP simple, solo para su red local."
+
+[hu-hu]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "A Chroma egy nyílt forráskódú, MI-natív vektoralapú adatbázis az Ön TerraMaster NAS-ához. Tároljon beágyazásokat és futtasson hasonlósági keresést a HTTP API-n keresztül, visszakereséssel kiegészített generáláshoz és szemantikus keresőalkalmazásokhoz. A hivatalos Chroma Docker-képből csomagolva (Apache License 2.0). Nincs beépített webes felület: a port a HTTP API-t nyújtja. A hitelesítés alapértelmezés szerint ki van kapcsolva, ezért csak a helyi hálózatán használja az alkalmazást, vagy állítsa be a felsőbb szintű hitelesítési lehetőségeket. Az adatok a TOS adatmappában vannak, ezért a NAS többi adatával együtt készítsen róluk biztonsági mentést. Az API sima HTTP, csak a helyi hálózatra."
+
+[pl-pl]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma to otwarta, natywna dla AI wektorowa baza danych dla Twojego TerraMaster NAS. Przechowuj osadzenia i wykonuj wyszukiwanie podobieństwa przez API HTTP, do zastosowań generowania wspomaganego wyszukiwaniem i wyszukiwania semantycznego. Spakowane z oficjalnego obrazu Docker Chroma (Apache License 2.0). Nie ma wbudowanego interfejsu internetowego: port udostępnia API HTTP. Uwierzytelnianie jest domyślnie wyłączone, więc korzystaj z aplikacji tylko w sieci lokalnej lub skonfiguruj opcje uwierzytelniania projektu nadrzędnego. Dane są przechowywane w folderze danych TOS, więc wykonaj ich kopię zapasową wraz z pozostałymi danymi NAS. API to zwykłe HTTP, tylko dla Twojej sieci lokalnej."
+
+[tr-tr]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma, TerraMaster NAS'ınız için açık kaynaklı, yapay zekâya özgü bir vektör veritabanıdır. Gömme vektörlerini depolayın ve HTTP API üzerinden benzerlik araması çalıştırın; geri getirme destekli üretim ve anlamsal arama uygulamaları içindir. Resmî Chroma Docker imajından paketlenmiştir (Apache License 2.0). Yerleşik bir web arayüzü yoktur: bağlantı noktası HTTP API'sini sunar. Kimlik doğrulama varsayılan olarak kapalıdır; bu nedenle uygulamayı yalnızca yerel ağınızda kullanın ya da yukarı akış kimlik doğrulama seçeneklerini ayarlayın. Veriler TOS veri klasöründe saklanır; NAS'ınızdaki diğer verilerle birlikte yedekleyin. API, yalnızca yerel ağınız için düz HTTP'dir."
+
+[ru-ru]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma — векторная база данных с открытым исходным кодом, созданная для ИИ, для вашего TerraMaster NAS. Храните эмбеддинги и выполняйте поиск по сходству через HTTP API — для генерации с дополнением поиском и приложений семантического поиска. Упаковано из официального Docker-образа Chroma (Apache License 2.0). Встроенного веб-интерфейса нет: порт обслуживает HTTP API. Аутентификация по умолчанию отключена, поэтому держите приложение только в локальной сети или настройте параметры аутентификации upstream-проекта. Данные хранятся в папке данных TOS, делайте их резервные копии вместе с остальными данными NAS. API — обычный HTTP, только для вашей локальной сети."
+
+[pt-pt]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "O Chroma é uma base de dados vetorial de código aberto, nativa de IA, para o seu TerraMaster NAS. Armazene embeddings e execute pesquisas por semelhança através da API HTTP, para geração aumentada por recuperação e aplicações de pesquisa semântica. Empacotado a partir da imagem Docker oficial do Chroma (Apache License 2.0). Não há interface web incorporada: a porta serve a API HTTP. A autenticação está desativada por predefinição, por isso mantenha a aplicação apenas na sua rede local ou configure as opções de autenticação do projeto original. Os dados são guardados na pasta de dados do TOS, por isso faça cópias de segurança juntamente com os restantes dados do NAS. A API é HTTP simples, apenas para a sua rede local."
+
+[cs-cz]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma je open source vektorová databáze nativní pro AI pro váš TerraMaster NAS. Ukládejte embeddingy a spouštějte vyhledávání podle podobnosti přes HTTP API, pro generování obohacené o vyhledávání a aplikace sémantického vyhledávání. Zabaleno z oficiálního Docker obrazu Chroma (Apache License 2.0). Není zde žádné vestavěné webové rozhraní: port poskytuje HTTP API. Ověřování je ve výchozím nastavení vypnuté, proto používejte aplikaci pouze ve své místní síti nebo nastavte možnosti ověřování upstream projektu. Data jsou uložena ve složce dat TOS, zálohujte je proto společně s ostatními daty vašeho NAS. API je prosté HTTP, pouze pro vaši místní síť."
+
+[da-dk]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma er en open source, AI-nativ vektordatabase til din TerraMaster NAS. Gem indlejringer og kør lighedssøgning via HTTP API'et til retrieval-augmented generation og semantiske søgeapps. Pakket fra det officielle Chroma Docker-image (Apache License 2.0). Der er ingen indbygget webgrænseflade: porten leverer HTTP API'et. Godkendelse er som standard slået fra, så hold appen kun på dit lokale netværk eller opsæt upstream-projektets godkendelsesmuligheder. Data gemmes i TOS-datamappen, så tag backup af dem sammen med resten af dine NAS-data. API'et er almindelig HTTP, kun til dit lokale netværk."
+
+[nl-nl]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma is een open source, AI-native vectordatabase voor uw TerraMaster NAS. Bewaar embeddings en voer gelijkeniszoekopdrachten uit via de HTTP API, voor retrieval-augmented generation en semantische zoekapps. Verpakt uit de officiële Chroma Docker-image (Apache License 2.0). Er is geen ingebouwde webinterface: de poort levert de HTTP API. Authenticatie staat standaard uit, dus houd de app alleen op uw lokale netwerk of stel de authenticatieopties van het upstreamproject in. Gegevens worden opgeslagen in de TOS-gegevensmap, maak er dus een back-up van samen met de rest van uw NAS-gegevens. De API is gewone HTTP, alleen voor uw lokale netwerk."
+
+[nb-no]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma er en åpen kildekode, AI-nativ vektordatabase for din TerraMaster NAS. Lagre embeddings og kjør likhetssøk via HTTP API-et, for retrieval-augmented generation og semantiske søkeapper. Pakket fra det offisielle Chroma Docker-bildet (Apache License 2.0). Det finnes ikke noe innebygd webgrensesnitt: porten leverer HTTP API-et. Autentisering er slått av som standard, så hold appen kun på ditt lokale nettverk eller sett opp oppstrømsprosjektets autentiseringsalternativer. Data lagres i TOS-datamappen, så ta sikkerhetskopi av dem sammen med resten av NAS-dataene dine. API-et er ren HTTP, kun for ditt lokale nettverk."
+
+[sv-se]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma är en öppen källkod, AI-nativ vektordatabas för din TerraMaster NAS. Lagra inbäddningar och kör likhetssökning via HTTP API:et, för retrieval-augmented generation och semantiska sökappar. Paketerad från den officiella Chroma Docker-avbildningen (Apache License 2.0). Det finns inget inbyggt webbgränssnitt: porten levererar HTTP API:et. Autentisering är avstängd som standard, så håll appen endast på ditt lokala nätverk eller ställ in uppströmsprojektets autentiseringsalternativ. Data lagras i TOS-datamappen, så säkerhetskopiera dem tillsammans med resten av dina NAS-data. API:et är vanlig HTTP, endast för ditt lokala nätverk."
+
+[el-gr]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Το Chroma είναι μια βάση δεδομένων διανυσμάτων ανοιχτού κώδικα, εγγενής στην τεχνητή νοημοσύνη, για το TerraMaster NAS σας. Αποθηκεύστε embeddings και εκτελέστε αναζήτηση ομοιότητας μέσω του HTTP API, για εφαρμογές ανάκτησης-ενισχυμένης παραγωγής και σημασιολογικής αναζήτησης. Πακεταρισμένο από την επίσημη εικόνα Docker του Chroma (Apache License 2.0). Δεν υπάρχει ενσωματωμένο περιβάλλον ιστού: η θύρα παρέχει το HTTP API. Η ταυτοποίηση είναι απενεργοποιημένη από προεπιλογή, επομένως κρατήστε την εφαρμογή μόνο στο τοπικό σας δίκτυο ή ρυθμίστε τις επιλογές ταυτοποίησης του αρχικού έργου. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφα ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS. Το API είναι απλό HTTP, μόνο για το τοπικό σας δίκτυο."
+
+[ro-ro]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma este o bază de date vectorială open source, nativă pentru IA, pentru TerraMaster NAS-ul dumneavoastră. Stocați embeddings și rulați căutări de similaritate prin API-ul HTTP, pentru aplicații de generare augmentată prin recuperare și căutare semantică. Împachetat din imaginea Docker oficială Chroma (Apache License 2.0). Nu există o interfață web încorporată: portul servește API-ul HTTP. Autentificarea este dezactivată implicit, așa că păstrați aplicația doar în rețeaua locală sau configurați opțiunile de autentificare ale proiectului din amonte. Datele sunt stocate în folderul de date TOS, așa că faceți-le copii de siguranță împreună cu restul datelor NAS-ului. API-ul este HTTP simplu, doar pentru rețeaua dumneavoastră locală."
+
+[th-th]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma คือฐานข้อมูลเวกเตอร์แบบโอเพนซอร์สที่ออกแบบมาสำหรับ AI สำหรับ TerraMaster NAS ของคุณ จัดเก็บ embedding และเรียกใช้การค้นหาความคล้ายคลึงผ่าน HTTP API สำหรับแอปการสร้างแบบเสริมด้วยการดึงข้อมูลและการค้นหาเชิงความหมาย แพ็กเกจจากอิมเมจ Docker อย่างเป็นทางการของ Chroma (Apache License 2.0) ไม่มีเว็บอินเทอร์เฟซในตัว พอร์ตนี้ให้บริการ HTTP API การตรวจสอบสิทธิ์ถูกปิดใช้งานตามค่าเริ่มต้น ดังนั้นโปรดใช้แอปเฉพาะในเครือข่ายท้องถิ่นของคุณ หรือตั้งค่าตัวเลือกการตรวจสอบสิทธิ์ของโครงการต้นน้ำ ข้อมูลถูกจัดเก็บในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลร่วมกับข้อมูลอื่น ๆ ของ NAS API เป็น HTTP ธรรมดาสำหรับเครือข่ายท้องถิ่นของคุณเท่านั้น"
+
+[vi-vn]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma là cơ sở dữ liệu vector mã nguồn mở, gốc AI, dành cho TerraMaster NAS của bạn. Lưu trữ embedding và chạy tìm kiếm tương tự qua HTTP API, cho các ứng dụng tạo sinh tăng cường truy xuất và tìm kiếm ngữ nghĩa. Được đóng gói từ image Docker chính thức của Chroma (Apache License 2.0). Không có giao diện web tích hợp: cổng phục vụ HTTP API. Xác thực tắt theo mặc định, vì vậy hãy giữ ứng dụng chỉ trong mạng cục bộ của bạn hoặc thiết lập các tùy chọn xác thực của dự án gốc. Dữ liệu được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu cùng với phần còn lại của dữ liệu NAS. API là HTTP thuần túy, chỉ dành cho mạng cục bộ của bạn."
+
+[id-id]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma adalah basis data vektor sumber terbuka yang native AI untuk TerraMaster NAS Anda. Simpan embedding dan jalankan pencarian kemiripan melalui HTTP API, untuk aplikasi retrieval-augmented generation dan pencarian semantik. Dikemas dari image Docker resmi Chroma (Apache License 2.0). Tidak ada antarmuka web bawaan: porta ini melayani HTTP API. Autentikasi nonaktif secara default, jadi gunakan aplikasi hanya di jaringan lokal Anda atau atur opsi autentikasi proyek upstream. Data disimpan di folder data TOS, jadi cadangkan bersama data NAS lainnya. API adalah HTTP biasa, hanya untuk jaringan lokal Anda."
+
+[ar-sa]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma قاعدة بيانات متجهات مفتوحة المصدر ومصممة للذكاء الاصطناعي لجهاز TerraMaster NAS الخاص بك. خزّن التضمينات ونفّذ البحث بالتشابه عبر HTTP API، لتطبيقات التوليد المعزز بالاسترجاع والبحث الدلالي. مُغلّفة من صورة Docker الرسمية لـ Chroma (Apache License 2.0). لا توجد واجهة ويب مدمجة: المنفذ يقدّم HTTP API. المصادقة معطّلة افتراضيًا، لذا احتفظ بالتطبيق في شبكتك المحلية فقط أو اضبط خيارات مصادقة المشروع الأصلي. تُحفظ البيانات في مجلد بيانات TOS، لذا انسخها احتياطيًا مع بقية بيانات NAS. واجهة API هي HTTP عادية، لشبكتك المحلية فقط."
+
+[he-il]
+name = "Chroma"
+auth = "fe2131-art"
+descript = "Chroma הוא מסד נתונים וקטורי בקוד פתוח, יליד AI, עבור ה-TerraMaster NAS שלך. אחסן embeddings והפעל חיפוש דמיון דרך HTTP API, עבור יישומי יצירה מוגברת-שליפה וחיפוש סמנטי. נארז מתמונת ה-Docker הרשמית של Chroma (Apache License 2.0). אין ממשק אינטרנט מובנה: היציאה משרתת את HTTP API. האימות כבוי כברירת מחדל, לכן שמור את האפליקציה ברשת המקומית שלך בלבד או הגדר את אפשרויות האימות של הפרויקט המקורי. הנתונים נשמרים בתיקיית הנתונים של TOS, לכן גבה אותם יחד עם שאר נתוני ה-NAS. ה-API הוא HTTP רגיל, לרשת המקומית שלך בלבד."

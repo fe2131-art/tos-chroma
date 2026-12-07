@@ -1,0 +1,58 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: chromadb/chroma:1.5.9
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # All server state lives under /data (the persist_path in
+      # the image's baked-in /config.yaml, docker_single_node.yaml
+      # at the 1.5.9 tag: persist_path is the only setting). A
+      # test boot wrote chroma.sqlite3 and a segment directory
+      # there, and a restart re-read the same collection, so only
+      # this path is mounted. An empty data folder is safe: the
+      # server creates its catalog on first start. Back this
+      # folder up with the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # HTTP API only (Chroma has no built-in web UI; the port
+    # serves the v2 REST API on 8000 inside the container).
+    # No other port is published (the single-port policy, same
+    # as the other apps).
+    ports:
+      - "18116:8000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image declares no User and runs as
+    # root by design (entrypoint dumb-init -- chroma, no chown
+    # or privilege drop anywhere in the image config). There is
+    # no upstream -u guidance to follow (unlike Copyparty #29),
+    # so the package leaves the image's own user alone.
+    # No command: override — the image's own Entrypoint + Cmd
+    # (dumb-init -- chroma run /config.yaml) boot the server
+    # as-is (verified live: heartbeat 200, collection round-trip
+    # and restart persistence all passed with the stock command).
+    # No authentication is packaged: auth is off by default in
+    # the upstream single-node config, so the user must keep the
+    # app on the local network or set the upstream auth options
+    # (see the .lang, disclosed in all 26 languages). No token
+    # or credential is baked into the package.
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config. The image
+      # is Debian slim and ships no curl, wget, python3 or nc
+      # — only bash — so the probe is a bash /dev/tcp request
+      # (the Qdrant #15 / CloudBeaver #30 pattern) against the
+      # documented /api/v2/heartbeat endpoint, which answers
+      # 200 {"nanosecond heartbeat": ...} while the server is
+      # up (verified live; the probe itself was run one-shot
+      # against the booted server and exited 0).
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8000; printf 'GET /api/v2/heartbeat HTTP/1.0\\r\\n\\r\\n' >&3; grep -q '200 OK' <&3"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18116
+    protocol: http
