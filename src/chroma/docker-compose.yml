@@ -4,16 +4,18 @@ services:
   __APP_ID__:
     image: chromadb/chroma:1.5.9
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # All server state lives under /data (the persist_path in
+    # the image's baked-in /config.yaml, docker_single_node.yaml
+    # at the 1.5.9 tag: persist_path is the only setting). A
+    # test boot wrote chroma.sqlite3 and a segment directory
+    # there, and a restart re-read the same collection, so only
+    # this path is mounted. An empty data folder is safe: the
+    # server creates its catalog on first start. Back this
+    # folder up with the rest of the NAS data.
     volumes:
-      # All server state lives under /data (the persist_path in
-      # the image's baked-in /config.yaml, docker_single_node.yaml
-      # at the 1.5.9 tag: persist_path is the only setting). A
-      # test boot wrote chroma.sqlite3 and a segment directory
-      # there, and a restart re-read the same collection, so only
-      # this path is mounted. An empty data folder is safe: the
-      # server creates its catalog on first start. Back this
-      # folder up with the rest of the NAS data.
       - /Volume1/DockerAppData/__APP_ID__/data:/data
     # HTTP API only (Chroma has no built-in web UI; the port
     # serves the v2 REST API on 8000 inside the container).
@@ -23,7 +25,7 @@ services:
       - "18116:8000"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image declares no User and runs as
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image declares no User and runs as
     # root by design (entrypoint dumb-init -- chroma, no chown
     # or privilege drop anywhere in the image config). There is
     # no upstream -u guidance to follow (unlike Copyparty #29),
